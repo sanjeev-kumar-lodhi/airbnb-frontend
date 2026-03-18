@@ -1,0 +1,38 @@
+.container{
+  padding:40px 0;
+  border-bottom:1px solid #eee;
+}
+
+.location{
+  color:#717171;
+  margin-bottom:20px;
+}
+
+.neighbourhood{
+  margin-top:20px;
+}
+
+.neighbourhood h4{
+  font-size:16px;
+  margin-bottom:8px;
+}
+
+.map{
+  height:420px;
+  width:100%;
+  border-radius:14px;
+  overflow:hidden;
+}
+
+.home-marker{
+  width:40px;
+  height:40px;
+  background:#222;
+  border-radius:50%;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  box-shadow:0 4px 12px rgba(0,0,0,0.25);
+}

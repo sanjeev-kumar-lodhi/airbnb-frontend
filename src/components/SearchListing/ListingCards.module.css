@@ -1,0 +1,180 @@
+.roomContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  padding: 0 4%;
+}
+
+/* small laptops */
+@media (max-width: 1200px) {
+  .roomContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* tablet */
+@media (max-width: 900px) {
+  .roomContainer {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* mobile */
+@media (max-width: 600px) {
+  .roomContainer {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card{
+  width:100%;
+  aspect-ratio:1;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+}
+
+.imageContainer{
+  position:relative;
+  width:100%;
+  aspect-ratio:1;
+  border-radius:16px;
+  -webkit-border-radius:16px;
+  -moz-border-radius:16px;
+  -ms-border-radius:16px;
+  -o-border-radius:16px;
+}
+
+.imageContainer img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+
+/* Image slider */
+.left,
+.right{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  width:28px;
+  height:28px;
+  border-radius:50%;
+  border:none;
+  background:white;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:18px;
+}
+
+.left{
+  left:10px;
+}
+
+.right{
+  right:10px;
+}
+
+.left:hover,
+.right:hover{
+  background:#f2f2f2;
+}
+
+/*Start image sliding dots  */
+
+.dots{
+  position:absolute;
+  bottom:8px;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  gap:5px;
+}
+
+.dot{
+  width:7px;
+  height:7px;
+  background:#a6a5a5;
+  border-radius:50%;
+}
+
+.activeDot{
+  width:8px;
+  height:8px;
+  background:white;
+  border-radius:50%;
+}
+
+/*End image sliding dots  */
+
+
+.badge{
+  position:absolute;
+  top:12px;
+  left:12px;
+  background:white;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:600;
+}
+
+.heart{
+  position:absolute;
+  top:12px;
+  right:12px;
+  font-size:20px;
+  color:white;
+}
+
+.content{
+  margin-top:10px;
+  padding:4px 2px;
+}
+
+.titleRow{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.titleRow h3{
+  font-size:16px;
+  font-weight:600;
+  margin:0;
+}
+
+.rating{
+  font-size:14px;
+  font-weight:500;
+}
+
+.subtitle{
+  margin:4px 0;
+  color:#717171;
+  font-size:14px;
+}
+
+.price{
+  margin-top:6px;
+  font-size:14px;
+}
+
+.oldPrice{
+  text-decoration:line-through;
+  color:#717171;
+  margin-right:4px;
+}
+
+.newPrice{
+  font-weight:600;
+}
+
+
+
+.activeCard{
+  transform:scale(1.02);
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}

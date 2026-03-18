@@ -1,0 +1,40 @@
+.container{
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:20px 0;
+
+  border-bottom:1px solid #ebebeb;
+
+}
+
+.left{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+/* avatar */
+
+.avatar{
+  width:48px;
+  height:48px;
+
+  border-radius:50%;
+  object-fit:cover;
+}
+
+/* text */
+
+.name{
+  font-size:18px;
+  font-weight:600;
+  color:#222;
+}
+
+.info{
+  font-size:14px;
+  color:#717171;
+}

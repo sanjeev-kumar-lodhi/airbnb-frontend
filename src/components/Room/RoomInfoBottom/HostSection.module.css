@@ -1,0 +1,60 @@
+.container{
+  padding:40px 0;
+  border-bottom:1px solid #ebebeb;
+}
+
+.title{
+  font-size:22px;
+  font-weight:600;
+  margin-bottom:20px;
+}
+
+/* card */
+
+.card{
+  display:flex;
+  gap:40px;
+  align-items:flex-start;
+}
+
+/* left */
+
+.left{
+  text-align:center;
+}
+
+.avatar{
+  width:90px;
+  height:90px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.badge{
+  margin-top:5px;
+  font-size:14px;
+  color:#717171;
+}
+
+/* right */
+
+.right{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.btn{
+  margin-top:10px;
+  padding:12px 18px;
+
+  border:1px solid black;
+  border-radius:10px;
+
+  background:white;
+  cursor:pointer;
+}
+
+.btn:hover{
+  background:#f7f7f7;
+}

@@ -1,0 +1,39 @@
+.container{
+
+  padding:25px 0;
+
+  border-bottom:1px solid #ebebeb;
+
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+
+}
+
+.title{
+  font-size:22px;
+  font-weight:600;
+}
+
+.description{
+  font-size:15px;
+  line-height:1.6;
+  color:#222;
+  max-width:650px;
+}
+
+.showMore{
+
+  background:none;
+  border:none;
+
+  padding:0;
+
+  font-size:15px;
+  font-weight:600;
+
+  text-decoration:underline;
+
+  cursor:pointer;
+
+}

@@ -1,0 +1,25 @@
+.wrapper {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* TOP SECTION */
+.topSection {
+  display: flex;
+  gap: 40px;
+}
+
+/* LEFT */
+.topSection > :first-child {
+  width: 65%;
+}
+
+/* RIGHT */
+.right {
+  width: 35%;
+}
+
+/* FULL WIDTH BELOW */
+.fullWidth {
+  margin-top: 40px;
+}

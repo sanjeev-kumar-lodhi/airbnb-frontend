@@ -1,0 +1,47 @@
+.container{
+  padding:40px 0;
+}
+
+.title{
+  font-size:22px;
+  font-weight:600;
+  margin-bottom:20px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:40px;
+}
+
+/* section */
+
+.section{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.section h4{
+  font-size:16px;
+  font-weight:600;
+}
+
+.section p{
+  font-size:14px;
+  color:#222;
+}
+
+.link{
+  margin-top:10px;
+
+  background:none;
+  border:none;
+
+  font-size:14px;
+  font-weight:600;
+
+  text-decoration:underline;
+
+  cursor:pointer;
+}

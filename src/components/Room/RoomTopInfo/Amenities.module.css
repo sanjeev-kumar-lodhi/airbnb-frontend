@@ -1,0 +1,47 @@
+.container{
+  padding:40px 0;
+  border-bottom:1px solid #ebebeb;
+}
+
+.title{
+  font-size:22px;
+  font-weight:600;
+  margin-bottom:20px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px 40px;
+}
+
+.item{
+  display:flex;
+  align-items:center;
+  gap:12px;
+
+  font-size:16px;
+}
+
+.icon{
+  font-size:20px;
+}
+
+.showBtn{
+  margin-top:25px;
+
+  padding:12px 18px;
+
+  border:1px solid black;
+  border-radius:10px;
+
+  background:white;
+
+  font-weight:500;
+
+  cursor:pointer;
+}
+
+.showBtn:hover{
+  background:#f7f7f7;
+}
